@@ -14,11 +14,6 @@ excerpt: "What a k-means algorithm and a philosophy class at McGill taught me ab
 description: "What a k-means algorithm and a philosophy class at McGill taught me about categories, thrownness, and choosing where you go next."
 ---
 
-<!-- VIDEO: replace this comment with the YouTube embed for "Be the outlier" once it's uploaded. -->
-
-<!-- TODO: replace VIDEO_ID with the YouTube video ID for "Be the outlier". -->
-{% include embed/youtube.html id='VIDEO_ID' %}
-
 Ever feel like you're just a number? A cog in the machine?
 
 I made a one-minute video about this, but one minute wasn't enough. So here's the longer version, for anyone who wants to sit with it a little longer. Fair warning: like everything I write here, this will probably be right and wrong at the same time. I'm still figuring it out, and I'd rather figure it out with you.
@@ -81,8 +76,6 @@ Think of an architect who reviews cars. There are countless car reviewers, but o
 
 That's what I mean by your golden cluster: the one that forms around who you actually are, not the one you were sorted into.
 
-<!-- Fran: optional. Your own golden-cluster combination, for example data science plus philosophy plus health. -->
-
 ## Where you go next
 
 I'm still figuring this out, and I suspect I'll read this post in a few years and wince a little. That's okay. That's kind of the point.
@@ -105,3 +98,9 @@ Heidegger joined the Nazi Party in 1933, and that history is part of reading him
 - Stanford Encyclopedia of Philosophy, ["Martin Heidegger"](https://plato.stanford.edu/entries/heidegger/).
 - Albert Ellis on global self-rating and unconditional self-acceptance: ["Albert Ellis on evaluating selves"](https://jebp.psychotherapy.ro/vol6no1/albert-ellis-on-evaluating-selves/).
 - David D. Burns, *Feeling Good: The New Mood Therapy* (1980), on the "labeling" thinking trap.
+
+---
+
+## Disclosure
+
+All opinions are my own.
