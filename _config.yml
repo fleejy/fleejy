@@ -47,8 +47,10 @@ google_site_verification: # fill in to your verification string
 # ↑ --------------------------
 # The end of `jekyll-seo-tag` settings
 
-google_analytics:
-  id: UA-86783084-2
+# GA4 measurement ID. Chirpy injects the standard gtag.js snippet in production builds.
+analytics:
+  google:
+    id: G-MLYL2M53HZ
 
 # Prefer color scheme setting.
 #
