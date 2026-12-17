@@ -42,6 +42,9 @@ social:
     - https://www.linkedin.com/in/fleejy
     - https://medium.com/@fuleejy
 
+# The image shown when a link to the site is shared (Open Graph / Twitter card)
+social_preview_image: /assets/img/social-preview.png
+
 google_site_verification: # fill in to your verification string
 
 # ↑ --------------------------
