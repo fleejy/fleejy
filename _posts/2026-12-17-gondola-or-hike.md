@@ -84,12 +84,12 @@ So, gondola or hike? Tell me which one you took last time, and what you got out 
 
 These are pointers for the "Same destination, different method" section, not an authority.
 
-1. <span id="ref-1"></span>Smith, D. W. (2013). Phenomenology. In *The Stanford encyclopedia of philosophy*. Stanford University. <https://plato.stanford.edu/entries/phenomenology/>
-2. <span id="ref-2"></span>Marcel, G. (1949). *Being and having* (K. Farrer, Trans.). Dacre Press. (Original work published 1935). Also Marcel, G. (1951). *The mystery of being: Vol. 1. Reflection and mystery* (G. S. Fraser, Trans.). Harvill Press. For the problem and mystery distinction, see Sweetman, B. (2004). Gabriel (-Honoré) Marcel. In *The Stanford encyclopedia of philosophy*. Stanford University. <https://plato.stanford.edu/entries/marcel/>. Search: [Google Scholar](https://scholar.google.com/scholar?q=Marcel+%22Being+and+Having%22)
+1. <span id="ref-1"></span>Smith, D. W. (2013). Phenomenology. In *The Stanford encyclopedia of philosophy*. Stanford University. [Stanford Encyclopedia: Phenomenology](https://plato.stanford.edu/entries/phenomenology/)
+2. <span id="ref-2"></span>Marcel, G. (1949). *Being and having* (K. Farrer, Trans.). Dacre Press. (Original work published 1935). Also Marcel, G. (1951). *The mystery of being: Vol. 1. Reflection and mystery* (G. S. Fraser, Trans.). Harvill Press. For the problem and mystery distinction, see Sweetman, B. (2004). Gabriel (-Honoré) Marcel. In *The Stanford encyclopedia of philosophy*. Stanford University. [Stanford Encyclopedia: Gabriel Marcel](https://plato.stanford.edu/entries/marcel/). Search: [Google Scholar](https://scholar.google.com/scholar?q=Marcel+%22Being+and+Having%22)
 3. <span id="ref-3"></span>McGilchrist, I. (2009). *The master and his emissary: The divided brain and the making of the Western world*. Yale University Press. The left brain, right brain split is widely criticised, so I use it here as a metaphor. Search: [Google Scholar](https://scholar.google.com/scholar?q=McGilchrist+%22The+Master+and+His+Emissary%22)
 4. <span id="ref-4"></span>Democracy as an ongoing process and not a finished state: a general idea from my minor in international development studies, with no single source cited.
-5. <span id="ref-5"></span>Second law of thermodynamics. (n.d.). In *Wikipedia*. <https://en.wikipedia.org/wiki/Second_law_of_thermodynamics>
-6. <span id="ref-6"></span>Seneca, L. A. (n.d.). Letter XVIII: On festivals and fasting. In *Moral letters to Lucilius* (R. M. Gummere, Trans.). Standard Ebooks. <https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-18> (Original work published ca. 65 CE)
+5. <span id="ref-5"></span>Second law of thermodynamics. (n.d.). In *Wikipedia*. [Wikipedia: Second law of thermodynamics](https://en.wikipedia.org/wiki/Second_law_of_thermodynamics)
+6. <span id="ref-6"></span>Seneca, L. A. (n.d.). Letter XVIII: On festivals and fasting. In *Moral letters to Lucilius* (R. M. Gummere, Trans.). Standard Ebooks. [Letter XVIII at Standard Ebooks](https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-18) (Original work published ca. 65 CE)
 
 ---
 
