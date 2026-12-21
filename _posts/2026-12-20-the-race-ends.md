@@ -54,7 +54,7 @@ If you've felt lost since the lanes ended, maybe you're not behind. And it might
 
 So maybe you're just sailing now.
 
-I'm probably right about some of this and wrong about the rest. That's okay. I'm just a traveller, and I'd rather work it out out loud. Give me a year and I'll probably cringe at how many sailing metaphors I fit into 1 post.
+I'm just a traveller, and I'd rather work it out out loud. Give me a year and I'll probably cringe at how many sailing metaphors I fit into 1 post.
 
 So tell me, what's 1 star you're steering by right now?
 
