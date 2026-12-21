@@ -42,6 +42,8 @@ Following the boat ahead is the lane habit in new water. It worked in the canal 
 
 You can't paddle nonstop. It's exhausting, and a boat paddled flat out the whole way comes with a worn-out paddler. So you let it glide sometimes. That's not quitting. That's momentum: the boat keeps moving on the push you already gave it, and you get your breath back.
 
+Rest matters for more than your legs. I'll expand on why in a later post. I don't mean the kind where you lie down. I mean a cognitive reset, and spiritual rest.
+
 The second thing is harder for me: not fighting the wind. A sailboat can't sail straight into it. There's a no-go zone, roughly 45 degrees either side of the wind, where the sails flap and the boat stalls. Sailors call that luffing. [\[2\]](#ref-2) They don't push through it. They trim the sails, which means adjusting them to the angle of the wind, and when the wind is against them they tack, zigzagging across it so the wind does the work. [\[3\]](#ref-3) Resisting makes noise. Trimming makes progress.
 
 That's the part I want to practice. The flow isn't something you find by pushing harder. You find it by adjusting to what's already moving, and then letting it carry you. If you've ever pointed straight at something and wondered why nothing moved, that's the picture.
