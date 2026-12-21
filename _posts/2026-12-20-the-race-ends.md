@@ -16,7 +16,7 @@ Nobody told me the race ends.
 
 For a long time I was in a lane. Everyone around me paddled the same direction, and the point was to finish first. I'm not complaining. A lane is a great way to learn how to paddle. But I never heard anyone say what happens after the finish line.
 
-After undergrad, I didn't know what I wanted to do. So I tried out a lot of student clubs to find my interest, my passion, and what I was good at.
+During my undergrad, I didn't know what I wanted to do. So I tried out a lot of student clubs to find my interest, my passion, and what I was good at.
 
 ## The lane
 
