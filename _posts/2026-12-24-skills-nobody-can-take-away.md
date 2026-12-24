@@ -1,0 +1,87 @@
+---
+title: "Skills Nobody Can Take Away"
+date: 2026-12-24
+categories:
+  - blog
+tags:
+  - dont-skip-the-climb
+  - ai
+  - skills
+classes: wide
+excerpt: "My mom grew up in Korea after the war, and she told us to learn the skills nobody can take away. In a world of AI and automation, that advice matters more, not less."
+description: "My mom grew up in Korea after the war, and she told us to learn the skills nobody can take away. In a world of AI and automation, that advice matters more, not less."
+---
+
+My mom grew up in Korea after the war. She always told us: learn the skills nobody can take away from you.
+
+When she said it, she meant it literally. Swimming. A language. Being able to take care of yourself. After a war, those weren't hobbies. They were what you needed to survive, and they were the one thing nobody could take from you, because they lived in you and not in anything you owned.
+
+I think that advice applies in the world of AI too, in a way I didn't expect.
+
+## So many of our skills live inside a tool
+
+Lately I've noticed that a lot of our skills live inside a tool. A pianist needs a piano. A surgeon needs a scalpel. Most of us need a keyboard.
+
+And tools change. They break, they get replaced, and with AI, some of them change overnight. So maybe the skill nobody can take away isn't the tool. It's what you understand while you use it. The pianist still hears the music. The surgeon still knows the body. You still know why you're typing.
+
+I first learned this idea from the literature on affordances: what an object is worth depends on what you can do with it, and that's different for every person. [\[3\]](#ref-3)
+
+Tools are borrowed. What you bring to them is yours.
+
+## The driver's license, version 2
+
+Here's a modern example. I can imagine a future where cars are fully autonomous. Instead of buying a driver's license, we might be buying a license for an autonomous vehicle, one that says what the car is allowed to do on its own.
+
+But picture the day the system doesn't work. The sensors fail, the road is something the software hasn't seen, or the connection drops. Someone has to take over in manual mode. And the only person who can handle that well is someone who already knows how to drive, with real experience behind it.
+
+This isn't a new worry. Engineers who design automated systems have pointed out for decades that automation takes over the easy, routine work and leaves the human with the rare, hard cases, while quietly removing the practice that would have prepared them for those cases. [\[1\]](#ref-1) The better the system, the more it matters that the person behind it can still do the job.
+
+## Abundance isn't always a good thing
+
+I think this is why we still need to work on our manual, individual ability. We're heading into a world of abundance. Not always the positive kind, but abundance in many parts of our lives: answers, content, convenience, tools that do things for us. In that world, being self-sufficient is a skill of its own.
+
+Take the dishwasher. It's a wonderful machine. But you should still know how to wash dishes, and there's a system to it. I remember learning it in home economics class in middle school: sharp items first, while the water is clean, so you can see them and don't reach into the suds and cut yourself. I also remember learning to bake the basics, how to make a good scrambled egg, and how to make an apple pie crumble.
+
+There's a clear difference between two people standing in front of a dishwasher. One knows how to wash dishes by hand and chooses to use the machine to scale up. The other has never done it and depends entirely on the machine. The first person is using automation to expand what they can do. The second has handed the ability over.
+
+That's the same choice as the gondola and the hike from [the last piece]({% post_url 2026-12-17-gondola-or-hike %}). The choice is only real if you can do it either way.
+
+## Use it or lose it
+
+If you do have the skill, there's one more thing to watch: relying on a tool can quietly let the skill fade.
+
+This is grounded in how our bodies work. Muscles you stop using shrink. That's atrophy, and anyone who has spent a few weeks in a cast has seen it. Brains follow a similar rule. The neurons that fire together wire together, which means the connections you use get stronger. [\[2\]](#ref-2) The ones you stop using get weaker. Muscle memory, recall, and the feel for a craft are all built the same way, and they fade the same way when you stop.
+
+So if you rely on automation for something you can do yourself, treat it like exercise. Do it by hand sometimes. Not every time, and not as a punishment, but often enough that the pathway stays open.
+
+## What I'm taking from this
+
+My mom's advice wasn't really about swimming or languages. It was about owning something that can't be repossessed, switched off or updated out from under you.
+
+In the age of AI, I think that looks like this:
+
+1. Learn the thing by hand first, so you know what the tool is doing for you.
+2. Use automation to scale what you know, not to replace what you never learned.
+3. Keep practising, so the skill is still there on the day the tool isn't.
+
+Tools are borrowed. What you bring to them is yours, and you only keep it if you keep using it.
+
+So tell me: if every tool disappeared tomorrow, what's one skill you'd still have?
+
+## Appendix: references and notes
+
+These are pointers, not an authority.
+
+1. <span id="ref-1"></span>Bainbridge, L. (1983). Ironies of automation. *Automatica, 19*(6), 775-779. Search: [Google Scholar](https://scholar.google.com/scholar?q=Bainbridge+%22Ironies+of+Automation%22). For how vehicle automation levels assign the driving task back to a human when the system can't continue, see SAE International. (2021). *Taxonomy and definitions for terms related to driving automation systems for on-road motor vehicles* (J3016). [SAE J3016](https://www.sae.org/standards/content/j3016_202104/)
+2. <span id="ref-2"></span>"Neurons that fire together wire together" is a popular summary of Hebbian learning. Hebb, D. O. (1949). *The organization of behavior*. Wiley. The phrase itself is usually credited to Shatz, C. J. (1992). The developing brain. *Scientific American, 267*(3), 60-67. Search: [Google Scholar](https://scholar.google.com/scholar?q=Hebb+%22The+Organization+of+Behavior%22). It's a simplification, and I use it here as a plain-language way to say that practice strengthens connections.
+3. <span id="ref-3"></span>The idea that what a tool is worth depends on what you can do with it comes from Gibson, J. J. (1979). *The ecological approach to visual perception*. Houghton Mifflin. Search: [Google Scholar](https://scholar.google.com/scholar?q=Gibson+%22affordances%22+%22The+Ecological+Approach+to+Visual+Perception%22)
+
+---
+
+*This is part of a series, "Don't Skip the Climb." The short video version is on [YouTube](https://youtube.com/@fleejy), [TikTok](https://www.tiktok.com/@fleejy.ca) and [Instagram](https://www.instagram.com/fleejy.ca).*
+
+---
+
+## Disclosure
+
+All opinions are my own.
