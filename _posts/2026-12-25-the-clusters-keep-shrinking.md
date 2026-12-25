@@ -34,7 +34,7 @@ The clearest place to see this is the audience. The end of the mass audience is 
 
 ![Global online video vs cable subscriptions, 2015 to 2019. Online video subscriptions rose from about 230 million in 2015 to 864 million in 2019. Cable subscriptions slipped from about 560 million to 531 million. Online video passed cable in 2018.](/assets/img/charts/global-online-video-vs-cable.png)
 
-**Global online video and cable subscriptions, millions, 2015–2019.** Source: IHS Markit, in the MPA 2019 THEME Report [\[26\]](#ref-26). Exact in the report's text: 864M online video and 531M cable in 2019, and online video up 189M from 2018. Other points are read off the report's chart and are approximate. The axis starts at zero.
+> **Global online video and cable subscriptions, millions, 2015–2019.** Source: IHS Markit, in the MPA 2019 THEME Report [\[26\]](#ref-26). Exact in the report's text: 864M online video and 531M cable in 2019, and online video up 189M from 2018. Other points are read off the report's chart and are approximate. The axis starts at zero.
 
 Now ask yourself: when was the last time you watched live TV with your entire family? That used to be ordinary, because the TV was the only screen in the household. My grandparents describe it as something locked in a TV chest. Today everybody has at least one device, often several, and multiple connections to watch whatever they like. The audience didn't disappear. It split into smaller groups, down to one.
 
@@ -48,11 +48,11 @@ The money followed. Worldwide, digital was just under half of all ad spending in
 
 ![Digital share of global ad spending, 2019 and 2024. Digital was 54.3 percent of global advertising investment in 2019 and 72.7 percent in 2024.](/assets/img/charts/digital-share-of-ad-spend.png)
 
-**Digital's share of global ad spending.** Source: Statista data, via DataReportal [\[7\]](#ref-7). Only 2019 and 2024 are shown; I could not find an exact figure for 2018 and did not estimate the years between. The axis starts at zero.
+> **Digital's share of global ad spending.** Source: Statista data, via DataReportal [\[7\]](#ref-7). Only 2019 and 2024 are shown; I could not find an exact figure for 2018 and did not estimate the years between. The axis starts at zero.
 
 ![Canadian internet and TV advertising revenue, 2012 to 2021. Internet advertising revenue grew from 3.1 billion Canadian dollars in 2012 to 12.3 billion in 2021, passing TV in 2014. TV stayed near 3 billion, dipping to 2.7 billion in 2020.](/assets/img/charts/canada-internet-vs-tv-ads.png)
 
-**Canadian advertising revenue, billions of Canadian dollars, 2003–2021.** Source: Net Advertising Volume, 2013 and 2023 editions (CRTC and Statistics Canada for TV, IAB Canada for internet) [\[8\]](#ref-8). The 2003–2012 and 2013–2021 points come from two editions, and the 2023 edition restated 2012 TV from 3,578 to 3,614. TV excludes online TV revenue. The axis starts at zero.
+> **Canadian advertising revenue, billions of Canadian dollars, 2003–2021.** Source: Net Advertising Volume, 2013 and 2023 editions (CRTC and Statistics Canada for TV, IAB Canada for internet) [\[8\]](#ref-8). The 2003–2012 and 2013–2021 points come from two editions, and the 2023 edition restated 2012 TV from 3,578 to 3,614. TV excludes online TV revenue. The axis starts at zero.
 
 I'll save for another post what I'm seeing now: some companies that used to be online only are choosing to come back offline, on purpose.
 
@@ -110,7 +110,7 @@ That is the old startup idea, and AI is stretching it. The Lean AI Leaderboard t
 
 ![Revenue per employee, AI-native startups vs traditional software, May 2025. The top 10 AI-native startups averaged about 3.5 million dollars in revenue per employee. The 10 largest traditional software companies averaged about 0.6 million dollars.](/assets/img/charts/revenue-per-employee.png)
 
-**Average revenue per employee, May 2025 snapshot.** Source: web-strategist.com, using the Lean AI Leaderboard [\[25\]](#ref-25). One point in time, not a trend. The axis starts at zero.
+> **Average revenue per employee, May 2025 snapshot.** Source: web-strategist.com, using the Lean AI Leaderboard [\[25\]](#ref-25). One point in time, not a trend. The axis starts at zero.
 
 This is also why the nuclear individual matters more with agentic workflows, not less. The more you delegate, the more you forego. People say you have to delegate. I think the opposite will succeed as organizations shrink. Even leaders and CEOs have to do the same level of work, and talk with the other nuclear individuals in their company who provide that value.
 
