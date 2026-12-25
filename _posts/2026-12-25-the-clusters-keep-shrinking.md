@@ -26,7 +26,7 @@ Now the Korean author Song Gil-young says it is shrinking again, down to the **n
 
 For most of our lives, you had to belong to an organization to function. Now organizations are breaking into smaller pieces, and each of us is asked to be more refined on our own.
 
-Have you seen the video of the [evolution of the desk](https://time.com/3479342/desks-have-changed-in-30-years)? Fax, stapler, printer, notepad, squeezed into a computer, then one app. Whole departments collapsed into something you carry.
+Have you seen the video of the [evolution of the desk](https://innovationlabs.harvard.edu/articles/the-desk-seen-around-the-world)? Fax, stapler, printer, notepad, squeezed into a computer, then one app. Whole departments collapsed into something you carry.
 
 ## The end of the mass
 
