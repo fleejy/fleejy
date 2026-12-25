@@ -58,7 +58,7 @@ I'll save for another post what I'm seeing now: some companies that used to be o
 
 ## You already feel it as a customer
 
-It shows up in everyday life too. Walk-ins and waiting in line have become appointments and bookings. Haircuts with limited slots. Restaurants with limited seats. The upside is that capacity planning gets more predictable for you and for the business. The downside is losing anonymity and serendipity: wandering New York City and walking into a restaurant is harder once a place is popular and everyone reserves.
+It shows up in everyday life too. Walk-ins and waiting in line have become appointments and bookings. Haircuts with limited slots. Restaurants with limited seats. The upside is that capacity planning gets more predictable for you and for the business. The downside is losing anonymity and serendipity: wandering a big city and walking into a restaurant is harder once a place is popular and everyone reserves.
 
 I saw this at an izakaya in Japan, on a vacation of a couple of days. Everything ran through an app. The locals seemed to be seated right away, while other tourists lined up to scan a QR code that was already public on the website for booking ahead. I looked at the Japanese website instead, joined the virtual waitlist, and was called ahead of everyone in line, because the first person in line did not know what they were scanning for, or had to create an account first.
 
