@@ -132,6 +132,8 @@ So which cluster of yours got smaller? And how do you choose which way to climb?
 24. <span id="ref-24"></span>Lean AI Leaderboard. (n.d.). [leanaileaderboard.com](https://leanaileaderboard.com)
 25. <span id="ref-25"></span>web-strategist.com. (2025, May 13). AI startups are dominating traditional software in one key metric. [web-strategist.com](https://web-strategist.com/blog/2025/05/13/ai-startups-are-dominating-traditional-software-in-one-key-metric/) (top 10 AI-native startups averaged $3,477,056 revenue per employee on teams of about 24; top 10 traditional SaaS companies averaged $610,668 with about 21,000 employees.)
 
+Not cited above, but it prompted the thought in "From customer to worker": Google Korea. (2026, November 5). YouTube Ads | 리더스런치 - 이명한, 송길영, 장인성 | 업계 탑 '영피프티' 리더들의 점심 회동 [Video]. YouTube. [youtube.com/watch?v=y_8HSAea-2A](https://www.youtube.com/watch?v=y_8HSAea-2A)
+
 ---
 
 *This is part of the Outlier Log / 이상치 일지, inside the series "Don't Skip the Climb." The video version is on [YouTube](https://youtube.com/@fleejy), [TikTok](https://www.tiktok.com/@fleejy.ca) and [Instagram](https://www.instagram.com/fleejy.ca).*
