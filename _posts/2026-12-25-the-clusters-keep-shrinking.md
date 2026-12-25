@@ -44,7 +44,7 @@ I learned a version of this working at a financial institution, where I got to s
 
 Once the audience fragments, reach gets expensive and blurry. So brands shift budget toward creators, and often toward small ones, the nano and micro influencers with a thousand or ten thousand followers. Their audiences are tiny, but they are tight communities with trust. Research on influencer sales data points the same way: smaller creators can convert better than prominent ones, which means more return on each dollar. [\[6\]](#ref-6) The unit of advertising shrank with the audience, from a channel to a person.
 
-The money followed. Worldwide, digital was just under half of all ad spending in 2018, 54.3% in 2019, and 72.7% in 2024. [\[7\]](#ref-7) In Canada, internet advertising passed TV in 2014, and by 2021 it brought in $12.3 billion, about 4 times TV's $3.1 billion. [\[8\]](#ref-8)
+The money followed. Worldwide, digital was just under half of all ad spending in 2018, 54.3% in 2019, and 72.7% in 2024. [\[7\]](#ref-7) In Canada, internet advertising went from CA$0.2 billion in 2003 to passing TV in 2014, and by 2021 it brought in CA$12.3 billion, about 4 times TV's CA$3.1 billion. [\[8\]](#ref-8)
 
 ![Digital share of global ad spending, 2019 and 2024. Digital was 54.3 percent of global advertising investment in 2019 and 72.7 percent in 2024.](/assets/img/charts/digital-share-of-ad-spend.png)
 
@@ -52,7 +52,7 @@ The money followed. Worldwide, digital was just under half of all ad spending in
 
 ![Canadian internet and TV advertising revenue, 2012 to 2021. Internet advertising revenue grew from 3.1 billion Canadian dollars in 2012 to 12.3 billion in 2021, passing TV in 2014. TV stayed near 3 billion, dipping to 2.7 billion in 2020.](/assets/img/charts/canada-internet-vs-tv-ads.png)
 
-**Canadian advertising revenue, billions of Canadian dollars, 2012–2021.** Source: Net Advertising Volume, January 2023 (Statistics Canada and CRTC for TV, IAB Canada for internet) [\[8\]](#ref-8). TV excludes online TV revenue. The axis starts at zero.
+**Canadian advertising revenue, billions of Canadian dollars, 2003–2021.** Source: Net Advertising Volume, 2013 and 2023 editions (CRTC and Statistics Canada for TV, IAB Canada for internet) [\[8\]](#ref-8). The 2003–2012 and 2013–2021 points come from two editions, and the 2023 edition restated 2012 TV from 3,578 to 3,614. TV excludes online TV revenue. The axis starts at zero.
 
 I'll save for another post what I'm seeing now: some companies that used to be online only are choosing to come back offline, on purpose.
 
@@ -131,7 +131,7 @@ So which cluster of yours got smaller? And how do you choose which way to climb?
 5. <span id="ref-5"></span>Weprin, A. (2019, March 22). Worldwide streaming subscribers surpass cable subscribers for the first time. *MediaPost*. [MediaPost](https://www.mediapost.com/publications/article/333566/worldwide-streaming-subscribers-surpass-cable-subs.html) (citing the MPAA 2018 Theme Report: 613.3M online video vs 556M cable.)
 6. <span id="ref-6"></span>MIT Sloan Management Review. (n.d.). The surprising ROI of small online influencers. [MIT Sloan Management Review](https://sloanreview.mit.edu/article/the-surprising-roi-of-small-online-influencers/) (studies of Instagram sales data and TikTok livestreams: nano influencers had higher sales conversion than more prominent ones.)
 7. <span id="ref-7"></span>DataReportal. (2025, February 5). Digital 2025: Global advertising trends. [DataReportal](https://datareportal.com/reports/digital-2025-sub-section-global-advertising-trends) (Statista data: digital was 54.3% of global ad investment in 2019 and 72.7% in 2024.)
-8. <span id="ref-8"></span>Statistics Canada, CRTC, IAB Canada, News Media Canada, Magazines Canada, & Numerator. (2023, January). *Net advertising volume*. [Canadian Media Concepts / News Media Canada (PDF)](https://nmc-mic.ca/wp-content/uploads/2023/03/2021-Net-Ad-Volume_Feb_2023.pdf) (internet CA$3,418M in 2013, CA$3,793M in 2014 vs TV CA$3,511M; 2021 internet CA$12,323M vs TV CA$3,067M; online TV revenue excluded.)
+8. <span id="ref-8"></span>Statistics Canada, CRTC, IAB Canada, News Media Canada, Magazines Canada, & Numerator. (2023, January). *Net advertising volume*. [Canadian Media Concepts / News Media Canada (PDF)](https://nmc-mic.ca/wp-content/uploads/2023/03/2021-Net-Ad-Volume_Feb_2023.pdf) (internet CA$3,418M in 2013, CA$3,793M in 2014 vs TV CA$3,511M; 2021 internet CA$12,323M vs TV CA$3,067M; online TV revenue excluded. Earlier years: Canadian Media Concepts, *Net advertising volume* (2013 edition, 2003–2012), [PDF](https://nmc-mic.ca/wp-content/uploads/2021/10/NAV2012YTD-10012013-FINAL.pdf): internet CA$237M in 2003, TV CA$2,827M.)
 9. <span id="ref-9"></span>Folkman, J. (1971). Tumor angiogenesis: Therapeutic implications. *New England Journal of Medicine, 285*(21), 1182–1186. [doi:10.1056/NEJM197111182852108](https://doi.org/10.1056/NEJM197111182852108)
 10. <span id="ref-10"></span>Hanahan, D., & Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell, 144*(5), 646–674. [doi:10.1016/j.cell.2011.02.013](https://doi.org/10.1016/j.cell.2011.02.013)
 11. <span id="ref-11"></span>Darwin Correspondence Project. (n.d.). Survival of the fittest. [Darwin Correspondence Project](https://darwinproject.ac.uk/survival-of-the-fittest)
