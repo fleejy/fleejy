@@ -60,7 +60,7 @@ I'll save for another post what I'm seeing now: some companies that used to be o
 
 It shows up in everyday life too. Walk-ins and waiting in line have become appointments and bookings. Haircuts with limited slots. Restaurants with limited seats. The upside is that capacity planning gets more predictable for you and for the business. The downside is losing anonymity and serendipity: wandering a big city and walking into a restaurant is harder once a place is popular and everyone reserves.
 
-I saw this at an izakaya in Tokyo while on vacation. Everything ran through an app. The locals seemed to be seated right away, while other tourists lined up to scan a QR code that was already public on the website for booking ahead. I looked at the Japanese website instead, joined the virtual waitlist, and was called ahead of everyone in line, because the first person in line did not know what they were scanning for, or had to create an account first.
+I saw this at an izakaya in Tokyo while on vacation. Everything ran through an app. The locals seemed to be seated right away, while other tourists just lined up without looking at the sign at the entrance that said to sign up. The QR code for booking ahead was already public on the website. I looked at the Japanese website instead, joined the virtual waitlist, and was called ahead of everyone in line, because the first person in line did not know what they were scanning for, or had to create an account first.
 
 The same shift is behind the kiosk at McDonald's, and many experiences like it. We all feel the clusters getting smaller as consumers. I'll get into this in a separate piece on operational sciences and industrial engineering frameworks.
 
