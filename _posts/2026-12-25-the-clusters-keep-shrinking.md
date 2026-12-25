@@ -82,7 +82,7 @@ This reminds me of a story about cancer. A cell, or a tumor, that grows too big 
 
 Evolution points the same way. Herbert Spencer coined "survival of the fittest" in 1864, and Darwin adopted it in later editions of *On the Origin of Species*, starting with the fifth edition in 1869. [\[11\]](#ref-11) [\[12\]](#ref-12) "Fittest" doesn't mean biggest or strongest. It means best fitted to its circumstances. What survives is whatever fits the environment it is in, and when the environment changes, the fit has to change with it.
 
-We evolved through that adaptation, not through "I have 30 years of experience, so I must be right." I saw this in my own work during the shift to a consumption-based business model. Leaders and individual contributors suffered, because the traditional license-based model had brought them to where they were, and it no longer worked once they stuck with the mental model that built it.
+We evolved through that adaptation, not through "I have 30 years of experience, so I must be right this time too." I saw this in my own work during the shift to a consumption-based business model. Leaders and individual contributors suffered, because the traditional license-based model had brought them to where they were, and it no longer worked once they stuck with the mental model that built it.
 
 It was hardest for big enterprise leaders who had seen great success in a business where revenue grew with their customers' headcount, since licenses were sold per seat. They were too detached from the work itself to see or detect how professionals were changing the way they worked, and the old model quietly stopped fitting.
 
