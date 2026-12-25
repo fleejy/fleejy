@@ -60,7 +60,7 @@ Maybe we feel this less in the work we do, in our own line of business. That's w
 
 Song's forecast for work has moved in stages. First the middle management layer started to disappear. Then companies built in an older format began to suffer or vanish. Now the question is being asked of every large organization.
 
-I felt that last stage myself. At one of the largest organizations I've worked for, an entire organization was let go, including its C-suite. That is when it clicked for me that this was no longer only about individual contributors or middle managers. Even the giants we called too big to fail were starting to fall. We had mistaken their size for roots.
+I felt that last stage myself. I watched a whole organization be let go, all the way to the top. That is when it clicked for me that this was no longer only about individual contributors or middle managers. Even the giants we called too big to fail were starting to fall. We had mistaken their size for roots.
 
 ## What biology says about size
 
