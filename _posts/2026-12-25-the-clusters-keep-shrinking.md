@@ -102,7 +102,7 @@ Now compare the cells our bodies lean on when work gets hard. Stem cells stay fl
 
 People assume an organization needs hundreds or thousands of people. Then you go to a hackathon, a LANimal or a meetup. A team of 3 (business, technical, design, or even two technical co-founders) builds in 24 hours, or a couple of hours, the kind of idea and implementation that some companies buy.
 
-In the age of AI, missing technical or business skill is no longer the main barrier. A good idea that solves a real problem, backed by people, process and technology, can win.
+In the age of AI, missing technical or business skill is no longer the main barrier. A good idea that solves a real problem, backed by people, process and technology, can create lasting benefit for the people it serves.
 
 In 2019, I took part in Hacking Health in the Community, a three-day health hackathon in Toronto run by Hacking Health Toronto [\[22\]](#ref-22), held at Sidewalk Labs' space near the Toronto waterfront. It took place in the middle of a wider debate over whether smart-city plans could connect urban data with public health [\[23\]](#ref-23). Our idea was to bring wait-time data onto the advertising boards at bus stops, so you could see flu clinic and pharmacy wait times as you passed. It did well there. Afterwards, people from an advertising technology company approached us. They offered internships and project funding to sponsor the idea, because they could see it running on their own technology. In the end we didn't sell it to them. But it shows the kind of work a small team can do without needing many people.
 
