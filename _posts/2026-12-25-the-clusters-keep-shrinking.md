@@ -54,7 +54,7 @@ The money followed. Worldwide, digital was just under half of all ad spending in
 
 > **Canadian advertising revenue, billions of Canadian dollars, 2003–2021.** Source: Net Advertising Volume, 2013 and 2023 editions (CRTC and Statistics Canada for TV, IAB Canada for internet) [\[8\]](#ref-8). The 2003–2012 and 2013–2021 points come from two editions, and the 2023 edition restated 2012 TV from 3,578 to 3,614. TV excludes online TV revenue. The axis starts at zero.
 
-I'll save for another post what I'm seeing now: some companies that used to be online only are choosing to come back offline, on purpose.
+I'll save for another post what I'm seeing now: some companies that used to be online only are choosing to come back offline, on purpose. They're also buying the rights to live sports events. I think it's the human ingenuity people want to watch, the kind that isn't AI-generated. People are AI-fatigued and want something real, live and unscripted, where things can actually go wrong. A pre-rehearsed broadcast can't give you that. It has to be a live concert, a ballet, a sports competition.
 
 ## You already feel it as a customer
 
