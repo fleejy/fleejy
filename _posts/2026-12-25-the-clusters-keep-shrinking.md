@@ -36,7 +36,7 @@ The clearest place to see this is the audience. The end of the mass audience is 
 
 **Global online video and cable subscriptions, millions, 2015–2019.** Source: IHS Markit, in the MPA 2019 THEME Report [\[26\]](#ref-26). Exact in the report's text: 864M online video and 531M cable in 2019, and online video up 189M from 2018. Other points are read off the report's chart and are approximate. The axis starts at zero.
 
-Now ask yourself: when was the last time you watched live TV with your entire family? That used to be ordinary, because the TV was the only screen in the household. My grandparents describe it as something locked in a chest. Today everybody has at least one device, often several, and multiple connections to watch whatever they like. The audience didn't disappear. It split into smaller groups, down to one.
+Now ask yourself: when was the last time you watched live TV with your entire family? That used to be ordinary, because the TV was the only screen in the household. My grandparents describe it as something locked in a TV chest. Today everybody has at least one device, often several, and multiple connections to watch whatever they like. The audience didn't disappear. It split into smaller groups, down to one.
 
 ## Reach versus conversion
 
