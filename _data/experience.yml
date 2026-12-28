@@ -1,0 +1,23 @@
+# Edit this file to change the Experience page. `description` supports Markdown.
+work:
+  - role: "Technical enablement, GitHub Actions"
+    company: GitHub
+    dates: "Dates TBD"
+    description: "Description coming soon."
+  - role: "Real-time securities data service"
+    company: Wealthsimple
+    dates: "Dates TBD"
+    description: "Description coming soon."
+education:
+  - role: "Health informatics"
+    company: "School TBD"
+    dates: "Dates TBD"
+    description: "Description coming soon."
+  - role: "Master's, data science"
+    company: "School TBD"
+    dates: "Dates TBD"
+    description: "Description coming soon."
+  - role: "Cognitive science"
+    company: "McGill University"
+    dates: "Dates TBD"
+    description: "Description coming soon."
